@@ -1,0 +1,9 @@
+export { default as Logo } from './Logo';
+export { default as Hero } from './Hero';
+export { default as Inventory } from './Inventory';
+export { default as Trust } from './Trust';
+export { default as Consignation } from './Consignation';
+export { default as Contact } from './Contact';
+export { default as Footer } from './Footer';
+export { default as Navigation } from './Navigation';
+export { default as VehicleDetail } from './VehicleDetail';

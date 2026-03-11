@@ -1,0 +1,43 @@
+FOTOS DE AUTOS PARA ALCAZA AUTOMOTORES
+=====================================
+
+Basado en las imágenes proporcionadas, aquí están los vehículos identificados:
+
+1. TOYOTA COROLLA CROSS 2023
+   - Imagen: SUV blanco/gris plateado
+   - URL sugerida: https://images.unsplash.com/photo-1590222594722-efb4b65b3078
+   - Guardar como: toyota-corolla-cross.jpg
+
+2. FORD RANGER XLT 2022
+   - Imagen: Pickup doble cabina blanca
+   - URL sugerida: https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b
+   - Guardar como: ford-ranger-xlt.jpg
+
+3. VOLKSWAGEN GOL TREND 2023
+   - Imagen: Hatchback compacto
+   - URL sugerida: https://images.unsplash.com/photo-1583121274602-751fe37c8080
+   - Guardar como: vw-gol-trend.jpg
+
+4. HONDA HR-V EX 2023
+   - Imagen: SUV compacto blanco
+   - URL sugerida: https://images.unsplash.com/photo-1552519507-da3b142c6e3d
+   - Guardar como: honda-hrv-ex.jpg
+
+5. NISSAN SENTRA ADVANCE 2022
+   - Imagen: Sedan moderno
+   - URL sugerida: https://images.unsplash.com/photo-1606664515524-eda22b663ee1
+   - Guardar como: nissan-sentra-advance.jpg
+
+6. CHEVROLET TRACKER PREMIER 2023
+   - Imagen: SUV crossover
+   - URL sugerida: https://images.unsplash.com/photo-1617654112368-3079212d8fc9
+   - Guardar como: chevrolet-tracker-premier.jpg
+
+INSTRUCCIONES:
+1. Descargar las imágenes de las URLs sugeridas
+2. Guardarlas en esta carpeta con los nombres indicados
+3. Las imágenes deben ser de alta calidad (800x600 px mínimo)
+4. Formato preferido: JPG o PNG
+
+NOTA: También puedes usar tus propias fotos de los vehículos reales
+que tengas disponible en la concesionaria.

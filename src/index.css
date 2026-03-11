@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff6b35;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5722;
+}
+
+/* Button hover effects */
+.btn-primary {
+  background-color: #ff6b35;
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+  transform: scale(1);
+}
+
+.btn-primary:hover {
+  background-color: #ff5722;
+  transform: scale(1.05);
+}
+
+.btn-secondary {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #3a3a3a;
+}
+
+/* Card animations */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  box-shadow: 0 25px 50px -12px rgba(255, 107, 53, 0.25);
+  transform: translateY(-0.25rem);
+}
+
+/* Gradient backgrounds */
+.gradient-orange {
+  background: linear-gradient(135deg, #ff6b35 0%, #ff5722 100%);
+}
+
+.gradient-dark {
+  background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+}
+
+/* Text shadows */
+.text-shadow {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Orange accent colors */
+.text-orange {
+  color: #ff6b35;
+}
+
+.bg-orange {
+  background-color: #ff6b35;
+}
+
+.bg-dark {
+  background-color: #1a1a1a;
+}
+
+.bg-darker {
+  background-color: #0a0a0a;
+}
+
+.border-orange {
+  border-color: #ff6b35;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Custom components */
+
+.card-dark {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+  border: 1px solid #333333;
+}
+
+.card-dark:hover {
+  border-color: #ff6b35;
+  box-shadow: 0 0 30px rgba(255, 107, 53, 0.3);
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .text-responsive-4xl {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+  
+  .text-responsive-5xl {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+}
